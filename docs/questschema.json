@@ -152,6 +152,11 @@
                           "type": "integer",
                           "default": 1
                         },
+                        "ClampToTargetNumber": {
+                          "description": "Whether the completed number should be clamped to the target number, or allowed to exceed it.",
+                          "type": "boolean",
+                          "default": true
+                        },
                         "TimeLimit": {
                           "description": "Optional time limit to apply to this task, which starts as soon as it is the next mandatory task. 0 indicates no time limit",
                           "type": "number",
